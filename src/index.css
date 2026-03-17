@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -11,14 +12,14 @@
     --light-sky-blue: #b2e3ff;
     --light-orange: #E77c40;
     --red: #E74040;
-    --light-pink: #FFDCD1;
+    --light-pink: #e6bfb2;
     --light-gray: #737373;
     --yellow: #F3CD03;
-    --green: #2DC071;
+    --green: #A8D14E;
     --light-green: #B9EAA8;
 }
 
-body{
+body {
     font-family: "Montserrat", sans-serif;
     font-size: 16px;
 }
@@ -32,5 +33,196 @@ a {
 }
 
 p {
+    line-height: 1.2;
+}
+
+/* Utility Classes */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+/* Header Start */
+#header {
+    background-color: var(--dark-blue);
+}
+
+.logo {
+    height: 55px;
+    width: auto;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 2rem;
+    height: 80px;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li a {
+    color: #fff;
+    font-size: 14px;
+    margin: 0 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: var(--green);
+}
+
+.navbar div a {
+    color: #fff;
+}
+
+.account a:hover {
+    color: var(--green);
+    transition: all 0.3s ease;
+}
+
+.navbar .account .btn-join {
+    background-color: var(--green);
+    padding: 10px 20px;
+    margin-left: 25px;
+    border-radius: 5px;
+    color: var(--dark-blue);
+}
+
+.navbar .account .btn-join:hover {
+    color: var(--green);
+    background-color: var(--dark-blue);
+    transition: all 0.4s ease;
+}
+
+.navbar .account .btn-join svg {
+    font-size: 12px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+/* Header End */
+
+/* Main Start */
+/* Home Start */
+#home {
+    background-color: var(--dark-blue);
+    padding: 5rem 0 2rem 0; /* قلل المسافة تحت */
+}
+
+#home .home-header {
+    text-align: center;
+    color: #fff;
+    max-width: 450px;
+    margin: auto;
+    margin-top: -35px;
+}
+
+#home .home-header span {
+    color: var(--green);
+    font-weight: 600;
+}
+
+#home .home-header h1 {
+    font-size: 30px;
+    margin: 0 20px;
+    color: var(--light-pink);
+}
+
+#home .home-header p {
+    margin: 20px;
+    color: #fff;
     line-height: 1.4;
 }
+
+#home .home-header .btn {
+    border-radius: 5px;
+    padding: 10px 30px;
+    font-weight: 500;
+    border: 1px solid var(--green);
+    margin: 60px 10px;
+}
+
+#home .home-header .btn.btn-green {
+    color: var(--dark-blue);
+    background-color: var(--green);
+}
+
+#home .home-header .btn.btn-green:hover {
+    color: var(--green);
+    background-color: var(--dark-blue);
+    transition: all 0.4s ease;
+}
+
+#home .home-header .btn.btn-transparent {
+    color: var(--green);
+    background-color: transparent;
+}
+
+#home .home-header .btn.btn-transparent:hover {
+    color: var(--dark-blue);
+    background-color: var(--green);
+    transition: all 0.4s ease;
+}
+
+/* Card Container */
+#home .card-container {
+    margin: 2rem auto 0 auto; /* اقرب للنص فوق */
+    display: grid;
+    grid-template-columns: 1fr; /* موبايل */
+    max-width: 1050px;
+    gap: 20px;
+    align-items: start; /* خلي البطاقات من فوق */
+}
+
+@media (min-width: 768px) {
+    #home .card-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards على التابلت */
+    }
+}
+
+@media (min-width: 1024px) {
+    #home .card-container {
+        grid-template-columns: repeat(3, 1fr); /* 3 cards على الديسكتوب */
+    }
+}
+
+#home .card-container .card {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    max-width: 450px;
+    height: 160px; 
+}
+/* #home .card-container .card .icon {
+    padding: 12px;
+    display: inline-block;
+    border-radius: 10px;
+} */
+
+    /* #home .card-container .card .icon svg {
+        font-size: 15px;
+    } */
+
+#home .card-container .card a {
+    font-size: 17px;
+    font-weight: 550;
+    color: var(--dark-blue);
+    /* margin-top: 5px; */
+}
+
+#home .card-container .card .line {
+    width: 50px;
+    height: 2px;
+    display: block;
+    background-color: var(--green);
+    margin: 10px 0;
+}
+/* Home End */
+/* Main End */
